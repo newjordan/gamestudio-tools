@@ -407,6 +407,6 @@ Official verification used 4.7.2.stable.official.ed1daf0bf. The binary is not sh
 
 Copyright 2026 Jordan Newman / OmniSpace Technologies LLC.
 
-This kit is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
+This kit is licensed under the MITNC-1.0 License (MIT + NO CLAUDE). See [LICENSE](LICENSE) for the full text.
 
 Third-party attributions (ideas, specs, palettes, and any borrowed material) stay in each tool's README under **Source and licence**, together with that work's own licence. Dependencies (Pillow, numpy, pytest, and optionally fonttools and ffmpeg) are used under their own licences and are not copied into this tree. The DejaVu Sans subset used by a font-preview test is under the DejaVu / Bitstream Vera licence in `tests/fixtures/DejaVuSans-LICENSE.txt`.
